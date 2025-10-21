@@ -6,6 +6,7 @@
     <title>Portfolio</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="main.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <section class="navbar">
@@ -24,14 +25,51 @@
 
     <section class="hero">
         <div class="hero-title">
-            <h1 class=>Selamat Datang Di</h1>
+            <h1 class="welcome">Selamat Datang Di</h1>
             <h1>Portfolio Mohamad Agil Nur Eka Putra S. Abdul</h1>
             <p><strong>Mahasiswa | Pendidikan Teknologi Informasi</strong></p>
+            <a href="#about" class="cta-button">Pelajari Lebih Lanjut</a>
         </div>
 
         <div class="hero-img">
             <img src="saya.jpg" alt="gemorcaa">
         </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>Tentang Saya</h2>
+        <p>Saya adalah mahasiswa Pendidikan Teknologi Informasi yang antusias dalam dunia pengembangan web dan keamanan siber. Dengan pengalaman di HTML, CSS, JavaScript, dan desain grafis menggunakan Adobe Corel Draw, saya berkomitmen untuk menciptakan solusi digital yang inovatif dan aman.</p>
+    </section>
+
+    <section class="projects" id="projects">
+        <h2>Proyek Saya</h2>
+        <div class="project-list">
+            <div class="project-item">
+                <h3>Portfolio Website</h3>
+                <p>Website portfolio responsif yang menampilkan keterampilan dan proyek saya.</p>
+                <a href="#" class="project-link">Lihat Proyek</a>
+            </div>
+            <div class="project-item">
+                <h3>Desain Grafis</h3>
+                <p>Kumpulan desain grafis yang dibuat menggunakan Adobe Corel Draw.</p>
+                <a href="#" class="project-link">Lihat Proyek</a>
+            </div>
+            <div class="project-item">
+                <h3>Proyek Cybersecurity</h3>
+                <p>Studi kasus dan implementasi dasar keamanan jaringan.</p>
+                <a href="#" class="project-link">Lihat Proyek</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Kontak</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Nama Anda" required>
+            <input type="email" placeholder="Email Anda" required>
+            <textarea placeholder="Pesan Anda" required></textarea>
+            <button type="submit">Kirim Pesan</button>
+        </form>
     </section>
 
     <section class="skills" id="skills">
